@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tristan Services | Jardinage, Plomberie, Électricité</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        TL
+    </div>
+
+    <h1>Tristan Services</h1>
+
+    <p>Jardinage • Plomberie • Électricité • Bricolage</p>
+
+    <a class="button" href="tel:+33745814860">
+        📞 Appeler Tristan
+    </a>
+
+    <a class="button gold" href="#devis">
+        Demander un devis
+    </a>
+</header>
+
+
+<section>
+<h2>Mes services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌿 Jardinage</h3>
+<p>Entretien extérieur, taille, nettoyage et aménagement de vos espaces verts.</p>
+</div>
+
+<div class="card">
+<h3>🚰 Plomberie</h3>
+<p>Dépannage, installation et réparation de vos équipements.</p>
+</div>
+
+<div class="card">
+<h3>⚡ Électricité</h3>
+<p>Petits travaux électriques, installations et réparations.</p>
+</div>
+
+<div class="card">
+<h3>🔨 Bricolage</h3>
+<p>Montage, réparation et travaux du quotidien.</p>
+</div>
+
+</div>
+</section>
+
+
+
+<section class="zone">
+
+<h2>Zone d'intervention</h2>
+
+<p>
+📍 Vouilly<br>
+📍 La Cambe<br>
+📍 Autres communes prochainement
+</p>
+
+</section>
+
+
+
+<section id="devis">
+
+<h2>Demander un devis</h2>
+
+<form id="contactForm">
+
+<input type="text" id="nom" placeholder="Votre nom" required>
+
+<input type="email" id="email" placeholder="Votre email" required>
+
+<input type="tel" id="telephone" placeholder="Votre téléphone">
+
+<select id="service" required>
+
+<option value="">Choisir une prestation</option>
+<option>🌿 Jardinage</option>
+<option>🚰 Plomberie</option>
+<option>⚡ Électricité</option>
+<option>🔨 Bricolage</option>
+
+</select>
+
+
+<textarea id="demande" placeholder="Décrivez votre demande"></textarea>
+
+<div id="message" class="message"></div>
+
+<button type="submit" id="submitBtn">
+Envoyer ma demande
+</button>
+
+</form>
+
+</section>
+
+
+
+<section>
+
+<h2>Contact</h2>
+
+<p>
+📞 +33 7 45 81 48 60
+</p>
+
+<p>
+✉️ tristanlebrethon@gmail.com
+</p>
+
+</section>
+
+
+
+<footer>
+
+<p>
+© 2026 Tristan Services - Tous droits réservés
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
